@@ -1,0 +1,27 @@
+{
+  "name": "apijs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@jest/globals": "^30.2.0",
+    "axios": "^1.13.2",
+    "body-parser": "^2.2.1",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jest": "^30.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "supertest": "^7.1.4",
+    "uuid": "^13.0.0",
+    "xml2js": "^0.6.2"
+  }
+}
